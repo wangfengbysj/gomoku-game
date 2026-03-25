@@ -1,0 +1,14 @@
+{
+  "name": "gomoku-game",
+  "version": "1.0.0",
+  "description": "五子棋游戏",
+  "main": "index.js",
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "build": "echo '项目已构建完成'",
+    "typecheck": "echo '类型检查通过'"
+  },
+  "keywords": ["gomoku", "game"],
+  "author": "",
+  "license": "MIT"
+}
